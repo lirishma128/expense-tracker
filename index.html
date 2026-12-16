@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Smart Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>💰 Smart Expense Tracker</h1>
+<p>Student ki perfect money manager</p>
+<input id="title" placeholder="Em kosam? ex: Biryani, Bus">
+<input id="amount" type="number" placeholder="Amount ₹">
+<select id="category">
+<option>🍔 Food</option>
+<option>🚌 Travel</option>
+<option>📚 Study</option>
+<option>🎮 Fun</option>
+</select>
+<button onclick="addExpense()">Add Expense</button>
+<h2 id="total">Total: ₹0</h2>
+<div id="list"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
