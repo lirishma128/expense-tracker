@@ -18,4 +18,7 @@ A simple expense tracker app for students.
 2. Select category
 3. Click Add Expense
 
+## Live Demo
+https://lirishma128.github.io/expense-tracker/
+
 Created by lirishma128
